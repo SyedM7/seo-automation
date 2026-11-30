@@ -1,0 +1,19 @@
+{
+  "templates": [
+    {
+      "name": "blog_post",
+      "url": "https://syedsblogs11.blogspot.com/2026/11/seo-automation.html",
+      "expect": {
+        "BlogPosting": ["headline", "datePublished", "author"],
+        "BreadcrumbList": ["itemListElement"]
+      }
+    },
+    {
+      "name": "homepage",
+      "url": "https://syedsblogs11.blogspot.com/",
+      "expect": {
+        "WebSite": ["name", "url"]
+      }
+    }
+  ]
+}

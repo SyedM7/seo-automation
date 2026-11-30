@@ -1,0 +1,3 @@
+old_url,expected_url
+http://syedsblogs11.blogspot.com/,https://syedsblogs11.blogspot.com/
+https://syedsblogs11.blogspot.com/this-page-does-not-exist,https://syedsblogs11.blogspot.com/

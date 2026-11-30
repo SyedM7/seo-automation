@@ -1,0 +1,3 @@
+template,url,types_found,result,problems
+blog_post,https://syedsblogs11.blogspot.com/2026/11/seo-automation.html,"BlogPosting, ImageObject, Organization, Person, WebPage",FAIL,missing type BreadcrumbList
+homepage,https://syedsblogs11.blogspot.com/,"BlogPosting, ImageObject, Organization, Person, WebPage",FAIL,missing type WebSite

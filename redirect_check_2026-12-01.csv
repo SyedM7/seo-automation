@@ -1,0 +1,3 @@
+old_url,expected_url,hops,final_status,final_url,result,problems
+http://syedsblogs11.blogspot.com/,https://syedsblogs11.blogspot.com/,1,200,https://syedsblogs11.blogspot.com/,PASS,
+https://syedsblogs11.blogspot.com/this-page-does-not-exist,https://syedsblogs11.blogspot.com/,0,404,https://syedsblogs11.blogspot.com/this-page-does-not-exist,FAIL,no redirect; final status 404; wrong destination
